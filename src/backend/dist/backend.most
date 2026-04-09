@@ -1,0 +1,26 @@
+// Version: 1.0.0
+type Nat__490723111 = Nat__920180692;
+type Nat__920180692 = Nat;
+type QuoteId__943510559 = Nat;
+type QuoteRequest__397956349 =
+  {
+    budgetRange : Text;
+    customerName : Text;
+    email : Text;
+    flavorPreferences : Text;
+    id : QuoteId__943510559;
+    occasion : Text;
+    phone : Text;
+    preferredDate : Text;
+    specialRequests : Text;
+    submittedAt : Int
+  };
+actor {
+  stable nextQuoteIdRef : {var value : Nat};
+  stable quotes :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?QuoteRequest__397956349]];
+      var elementIndex : Nat__490723111
+    }
+};

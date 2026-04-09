@@ -1,0 +1,22 @@
+{
+  "overview": "A beautiful cake bakery business website where customers can browse the cake gallery and submit custom cake quote requests. Features a stunning hero section, cake showcase with sample items, and a full-featured quote request form that saves submissions to the backend.",
+  "features": [
+    "Cake gallery with sample products",
+    "Custom cake quote request form",
+    "Hero section with call-to-action",
+    "About the bakery section",
+    "Business hours and contact info in footer",
+    "Responsive design for mobile and desktop",
+    "Form submissions stored persistently"
+  ],
+  "category": "business",
+  "tags": [
+    "bakery",
+    "cake",
+    "business",
+    "showcase",
+    "quote-request",
+    "food"
+  ],
+  "last_updated": "2026-04-09T08:39:33.799Z"
+}

@@ -1,0 +1,30 @@
+type QuoteRequestInput = 
+ record {
+   budgetRange: text;
+   customerName: text;
+   email: text;
+   flavorPreferences: text;
+   occasion: text;
+   phone: text;
+   preferredDate: text;
+   specialRequests: text;
+ };
+type QuoteRequest = 
+ record {
+   budgetRange: text;
+   customerName: text;
+   email: text;
+   flavorPreferences: text;
+   id: QuoteId;
+   occasion: text;
+   phone: text;
+   preferredDate: text;
+   specialRequests: text;
+   submittedAt: int;
+ };
+type QuoteId = nat;
+service : {
+  getQuoteRequest: (id: QuoteId) -> (opt QuoteRequest) query;
+  getQuoteRequests: () -> (vec QuoteRequest) query;
+  submitQuoteRequest: (input: QuoteRequestInput) -> (QuoteRequest);
+}
